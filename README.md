@@ -128,7 +128,7 @@ GitHub: [@mgneropj](https://github.com/mgneropj)
   Made with ❤️ using Python and AI
 </p>
 
-## ?? Application Preview
+##  Application Preview
 
 <p align="center">
   <img src="screenshots/Homepage.png" width="100%" alt="Study Universe Netflix-inspired homepage">
