@@ -127,3 +127,10 @@ GitHub: [@mgneropj](https://github.com/mgneropj)
 <p align="center">
   Made with ❤️ using Python and AI
 </p>
+
+## ?? Application Preview
+
+<p align="center">
+  <img src="screenshots/Homepage.png" width="100%" alt="Study Universe Netflix-inspired homepage">
+</p>
+
